@@ -153,6 +153,33 @@
    "decision": "under 50 samples",
    "samples": null,
    "note": "WGS of one bortezomib-resistant gallbladder cancer cell line (from the abstract; full text not reachable)."
+  },
+  "10.1038/s41467-026-78485-x": {
+   "title": "Molecular characterization of large cell neuroendocrine carcinoma of the lung by multilayered omics analysis",
+   "citation": "Tateishi et al., Nature Communications",
+   "date": "2026-10-21",
+   "link": "https://doi.org/10.1038/s41467-026-78485-x",
+   "decision": "under 50 samples",
+   "samples": 21,
+   "note": "Ran AmpliconClassifier on CoRAL reconstructions from long-read WGS of 21 LCNEC cases."
+  },
+  "10.64898/2026.10.28.762523": {
+   "title": "Gene context shapes spatial organization and transcriptional heterogeneity of extrachromosomal DNA in cancer cells",
+   "citation": "Frank et al., bioRxiv",
+   "date": "2026-10-29",
+   "link": "https://doi.org/10.64898/2026.10.28.762523",
+   "decision": "not used",
+   "samples": null,
+   "note": "Cites the AmpliconSuite paper, but no tool is named outside the reference list."
+  },
+  "10.64898/2026.10.30.763015": {
+   "title": "Mapping chromothripsis across human cancer cell lines reveals genome evolution and therapeutic vulnerabilities",
+   "citation": "Leor et al., bioRxiv",
+   "date": "2026-10-30",
+   "link": "https://doi.org/10.64898/2026.10.30.763015",
+   "decision": "unclear",
+   "samples": null,
+   "note": "Results say it 'leveraged AmpliconArchitect-derived ecDNA calls' for cancer cell lines, which reads like reused CCLE calls; couldn't confirm the source or count (bioRxiv rate-limited, 30 Nov)."
   }
  }
 }
