@@ -51,7 +51,6 @@ h1, h2 { font-family: var(--head); font-weight: 600; letter-spacing: -.01em; tex
 .doors small { font: 400 calc(12px * var(--ls)) var(--mono); color: var(--muted); display: block; margin-top: 2px; }
 .elsewhere { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 28px; font-size: calc(14.5px * var(--ts)); align-items: baseline; }
 .addr { font: 400 calc(13.5px * var(--ls)) var(--mono); color: var(--muted); user-select: all; }
-.stamp { margin-top: 48px; font: 400 calc(12px * var(--ls)) var(--mono); color: var(--muted); }
 
 /* ---------- inner pages ---------- */
 .shell { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 64px; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
