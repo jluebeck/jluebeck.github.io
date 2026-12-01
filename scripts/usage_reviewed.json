@@ -177,9 +177,9 @@
    "citation": "Leor et al., bioRxiv",
    "date": "2026-10-30",
    "link": "https://doi.org/10.64898/2026.10.30.763015",
-   "decision": "unclear",
+   "decision": "not used",
    "samples": null,
-   "note": "Results say it 'leveraged AmpliconArchitect-derived ecDNA calls' for cancer cell lines, which reads like reused CCLE calls; couldn't confirm the source or count (bioRxiv rate-limited, 30 Nov)."
+   "note": "Reviewed by Jens on 1 Dec 2026: not applicable to the list. Earlier note: the text says it 'leveraged AmpliconArchitect-derived ecDNA calls' for cancer cell lines."
   }
  }
 }
